@@ -1,0 +1,51 @@
+
+
+Thumbs.db
+.DS_Store
+
+.vs/
+.vscode/
+*.suo
+*.user
+*.userprefs
+*.csproj
+*.unityproj
+*.sln
+*.pidb
+*.booproj
+*.svd
+
+# MonoDevelop
+*.pidb
+
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+
+
+Library/PackageCache/
+Library/PackageManager/
+PackageCache/
+Packages/PackageCache/
+
+
+Packages/*
+!Packages/manifest.json
+!Packages/packages-lock.json
+
+# Build results
+*.apk
+*.aab
+*.unitypackage
+
+# Crash dumps
+crash.dmp
+
+# Logs
+*.log
